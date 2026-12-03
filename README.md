@@ -36,7 +36,7 @@ My resume as an interactive single-page app, built for a QA Automation Engineer.
 | Unit      | Vitest (Angular's default runner)                                                                            |
 | E2E       | Playwright: page-object model, role-based locators, data-driven from the same resume data the UI renders     |
 | CI        | GitHub Actions: build → unit → E2E type-check → E2E, Playwright HTML report uploaded as an artifact          |
-| Hosting   | Vercel                                                                                                       |
+| Hosting   | Vercel, deployed from CI on every push to `main` once all tests pass                                         |
 
 Accessibility: semantic landmarks, keyboard support throughout, visible focus rings, `aria-expanded`/`aria-pressed`
 state, a skip link, and `prefers-reduced-motion` support (all animation is skipped).
