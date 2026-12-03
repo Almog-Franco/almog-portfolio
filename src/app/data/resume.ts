@@ -363,6 +363,25 @@ export const PROJECTS: Project[] = [
     links: [{ label: 'Source', href: `${GITHUB}/email-to-trello-qa`, icon: 'github' }],
   },
   {
+    id: 'the-rerun',
+    name: 'The Rerun',
+    tagline:
+      'A Claude Code agent that checks a data ingestion pipeline against its contract: it replays, reorders and backfills batches, then proves which guarantees hold.',
+    highlights: [
+      'Found 951 scanner records silently dropped while every count the pipeline reported about itself agreed',
+      'A retried batch inflates that day’s compliance rollup by 25%; a late backfill rolls last-seen dates back up to 2 days',
+      'Validated on seeded broken and healthy copies, so the agent can also report that the contract holds',
+    ],
+    tech: ['Python', 'PostgreSQL', 'SQL', 'Docker', 'Claude Code'],
+    terminal: [
+      '$ claude "use the contract-verifier agent"',
+      'VERDICT: CONTRACT BROKEN (6 of 6 FAIL)',
+      'G1 idempotent   FAIL  replayed B07',
+      'G3 complete     FAIL  951 sightings missing',
+    ],
+    links: [{ label: 'Source', href: `${GITHUB}/the-rerun`, icon: 'github' }],
+  },
+  {
     id: 'neon-runner',
     name: 'Neon Runner Deluxe',
     tagline: 'My vaporwave endless-runner mobile game for iOS and Android.',

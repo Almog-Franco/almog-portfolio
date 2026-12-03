@@ -22,7 +22,7 @@ My resume as an interactive single-page app, built for a QA Automation Engineer.
 - **Filter skills** with a `grep -i` search box.
 - **See key wins per role.** Each one is a metric chip with a single line, for example `3 days → 30 min`. Expand a role
   for the full bullet points.
-- **Browse projects.** Test frameworks, a mobile game, and this site, which has a live badge showing its latest
+- **Browse projects.** Test frameworks, a pipeline-checking agent, a mobile game, and this site, which has a live badge showing its latest
   GitHub Actions result.
 - **Switch light/dark theme.** The choice is saved, with no flash on reload.
 - **Copy the email in one click** or download the PDF resume.
